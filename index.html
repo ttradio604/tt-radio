@@ -320,7 +320,7 @@
                 <div class="track-label">Сейчас играет</div>
                 <div class="track-title" id="track-title">Загрузка...</div>
                 
-                <audio id="radio-stream" src="/radio/TT_Radio.mp3" preload="none"></audio>
+                <audio id="radio-stream" src="https://ttradio.ru/radio/TT_Radio.mp3" preload="none"></audio>
                 
                 <button class="play-btn" id="play-button">
                     <svg id="play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -402,7 +402,7 @@
         }
 
         function fetchTrackInfo() {
-            fetch('/radio/status-json.xsl')
+            fetch('https://ttradio.ru/radio/status-json.xsl')
                 .then(response => response.json())
                 .then(data => {
                     try {
